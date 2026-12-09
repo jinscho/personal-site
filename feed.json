@@ -7,6 +7,24 @@
 	"items": [
 		
 			{
+				"id": "http://jinscho.micro.blog/2026/12/09/about-to-settle-in-for/",
+				
+				"content_html": "<p>About to settle in for a 5-hour AI training at work. If I don&rsquo;t return, send a search party.</p>\n",
+				"content_text": "About to settle in for a 5-hour AI training at work. If I don't return, send a search party.\n",
+				"date_published": "2026-12-09T11:05:33-05:00",
+				"url": "https://inscho.org/2026/12/09/about-to-settle-in-for/",
+				"tags": ["AI"]
+			},
+			{
+				"id": "http://jinscho.micro.blog/2026/12/06/just-a-quick-public-service/",
+				
+				"content_html": "<p>Just a quick public service announcement: You don&rsquo;t need to support Spotify to visualize your streaming stats for the year. Cut the cord to big tech, lose the algorithm, and <a href=\"https://inscho.org/2026-listening-stats\">roll your own</a>!</p>\n",
+				"content_text": "Just a quick public service announcement: You don't need to support Spotify to visualize your streaming stats for the year. Cut the cord to big tech, lose the algorithm, and [roll your own](https://inscho.org/2026-listening-stats)!\n",
+				"date_published": "2026-12-06T18:42:37-05:00",
+				"url": "https://inscho.org/2026/12/06/just-a-quick-public-service/",
+				"tags": ["Music"]
+			},
+			{
 				"id": "http://jinscho.micro.blog/2026/12/05/worst-ultra-aid-station-ever/",
 				
 				"content_html": "<p>Worst ultra aid station ever.</p>\n<img src=\"uploads/2026/img-0990.jpg\" width=\"454\" height=\"600\" alt=\"A man wearing a black shirt, shorts, and a bandana is playfully pretending to eat a piece of broccoli while standing by a guardrail on a leaf-strewn roadside.\">\n",
